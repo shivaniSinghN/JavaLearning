@@ -1,0 +1,11 @@
+1. Java file name should start with capital letter 
+2. String[] args in main method is basically inputs provided from command line at runtime.
+3. String Data type is immutable in java. To ensure thread safty, security and memory uses and performance.
+4. String is a non - primitive data type.
+5. Primitive data type always hold a value while non primitive data type can be object/null.
+6. Primitive data types : byte, short, int , long, double, float, boolean, char
+7. Non Primitive data types : String , Integer, Objects
+8. Type casting means converting one data type into another.
+9. Methods of Strings : length() , toUpperCase() , toLowerCase() , charAt[i] , indexOf("vani") (To get the index of firrst occurance of substring, here 'v')
+    trim(), concat()
+10.Multiple methods can have the same name as long as the number and/or type of parameters are different.

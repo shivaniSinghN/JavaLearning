@@ -1,0 +1,4 @@
+1. ls : to see directory and files in current path
+2. pwd : to check current path
+3. cd : to check in sub folders 
+4. cmd + k : clear terminal
