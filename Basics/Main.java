@@ -1,3 +1,7 @@
+
+import java.util.HashMap;
+
+
 public class Main{
     public static void main(String[] args){
 
@@ -103,15 +107,41 @@ public class Main{
 
         //arrays
 
-        String arr = {"shivani", "saurav", "nidhi"};
+        String[] arr = {"shivani", "saurav", "nidhi"};
 
         // multi dimentional array
 
         int[][] myNumbers = { {1, 4, 2}, {3, 6, 8} };
-        
 
         
+        int result = calculation(1,2,3,4, arr);
+        int newResult = calculation(5,6,7,8, arr);
+        System.out.println("value : " + result);
+        System.out.println("value new : " + newResult);
+
+        HashMap<String,Integer> map = new HashMap<>();
+        map.put("Saurav",15);
+        
+
+      String ageValue = newmethod(map);
+      System.out.println("Return ge criteria : "+ ageValue);  
 
 
+    }
+
+    static int calculation(int a, int b, int c, int d, String[] arr){
+            int x = (a*a) + (b*b) + c*c + d*d;
+            return x;
+        }
+
+    static String newmethod(HashMap<String,Integer> map){
+        if(map.get("Saurav")<=18){
+            return "Young";
+        }else if(map.get("Saurav")>=18 && map.get("Saurav")<=30){
+            return "Adult";
+        }else{
+            return "old";
+        }
+        
     }
 }
