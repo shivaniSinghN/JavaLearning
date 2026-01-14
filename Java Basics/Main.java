@@ -124,7 +124,9 @@ public class Main{
         
 
       String ageValue = newmethod(map);
-      System.out.println("Return ge criteria : "+ ageValue);  
+      System.out.println("Return ge criteria : "+ ageValue); 
+
+      printNumber(1); 
 
 
     }
@@ -144,4 +146,14 @@ public class Main{
         }
         
     }
+    //Recurssion : Print number from 1 to 100
+
+    static void printNumber(int x){
+        if(x > 100) return;
+        System.out.print(x + " ");
+        x++;
+        printNumber(x);
+    }
 }
+
+//1)Factorial of a number, 2)find nth term of fabonacie series 3)sum of digits of a number 4)resverse a string
