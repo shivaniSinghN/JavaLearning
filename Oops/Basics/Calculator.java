@@ -1,10 +1,17 @@
 public class Calculator{
     double x;
     double y;
+    double z;
 
     public Calculator(double x, double y){
         this.x = x;
         this.y = y;
+    }
+
+    public Calculator(double x, double y, double z){
+        this.x = x;
+        this.y = y;
+        this.z = z;
     }
 
     public double sum(){
@@ -46,6 +53,8 @@ public class Calculator{
         double dic = x/y;
         return dic;
     }
+
+    
 
     
 }
